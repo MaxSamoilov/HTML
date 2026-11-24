@@ -1,0 +1,147 @@
+.modal {
+    max-width: 500px;
+    max-height: 100vh;
+    border: none;
+    border-radius: 16px;
+    background: #fff;
+    color: #3D3D3D;
+    overflow-y: auto;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    transition:
+         opacity 0.25s ease,
+         transform 0.25s ease,
+         overlay 0.25s allow-discrete,
+         display 0.25s allow-discrete;
+}
+
+.modal:popover-open::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(3px);
+}
+
+button.close{
+    border: none;
+    background-color: transparent;
+}
+
+.close path{
+    fill: #3D3D3D;
+}
+
+.close:hover path{
+    fill: #46A358;
+}
+
+.modalClose:focus-visible {
+     background: #f0f7f1;
+     color: #46A358;
+}
+
+div.closeWindow{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}
+
+div.registrationForm{
+    display: flex;
+    max-width: 500px;
+    max-height: 656px;
+    align-items: center;
+    flex-direction: column;
+    padding: 0 100px;
+    margin-top: 52px;
+    border-bottom: 10px solid;
+    border-color: #46A358;
+}
+
+ul.switch{
+    display: flex;
+    gap: 12px;
+    padding: 0 72px;
+    margin-bottom: 40px;
+}
+
+li.option{
+    border-right: 2px solid #46A358;
+    padding-right: 14px;
+}
+
+li.option.second{
+    border: none;
+}
+
+ul.form{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 14px 0 36px;
+}
+
+.diveded {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 14px;
+  }
+
+.diveded::before, .diveded::after {
+  content: '';
+  flex: 1; 
+  border-bottom: 1px solid  #EAEAEA;; 
+}
+
+.diveded::before {
+    margin-right: 16px;
+}
+  
+.diveded::after {
+    margin-left: 16px;
+}
+
+ul.optionsList{
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+
+li.fromField.lastField{
+    margin-bottom: 25px;
+}
+
+div.otherOptions{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+button.switchOptiop{
+    color: #3D3D3D;
+    font-family: "Cera Pro";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 16px; /* 80% */
+    border: none;
+    background-color: transparent;
+}
+
+button.switchOptiop:hover{
+    font-weight: 700;
+    color: #1b5627;
+}
+
+button.switchOptiop.active{
+    color: #46A358;
+    font-family: "Cera Pro";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 16px; /* 80% */
+}
